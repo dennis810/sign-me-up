@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esports Tournament Sign-Up</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+//            background-image: url(image here);
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+        .form-checkbox:checked {
+            background-color: #4f46e5;
+            border-color: #4f46e5;
+        }
+        .form-checkbox:checked:hover {
+            background-color: #4338ca;
+            border-color: #4338ca;
+        }
+        /* Simple animation for the form */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="text-white flex items-center justify-center min-h-screen p-4 sm:p-6 lg:p-8">
+
+    <div class="w-full max-w-lg mx-auto bg-gray-900/80 backdrop-blur-sm rounded-2xl shadow-2xl p-8 sm:p-10 lg:p-12 border border-gray-700 fade-in">
+        
+        <!-- Header Section -->
+        <div class="text-center mb-8">
+            <!-- Company Logo -->
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABQAAAALQCAMAAABJ/12sAAAAkFBMVEX///8AAAD///////////8AAAD///////////8AAAD///////////8AAAD///////////8AAAD///////////8AAAD///////////8AAAD///////////8AAAD///////////8AAAD///////////8AAAD///////////8AAAD///9SO4wAAAA MTrVAAAAAXRSTlMAQObYZgAAIABJREFUeJzs2dty4zAQBVBG////w5ccS4jFpI1tsqTzkfP8s7sAERtJ2tY2oVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVKlSpUqVapUqVapUqVapUqVapUqVapUqVKlSpUqVapUqVapUqVapUqVapUqVapUqVapUqVKlSpUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVapUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKlSpUqVKl-fQ/zLcc4=" alt="Company Logo" class="mx-auto mb-6 h-10">
+            <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">Company Esports Tournament</h1>
+            <p class="text-gray-400 mt-2">Sign up below to compete!</p>
+        </div>
+
+        <!-- Sign-Up Form -->
+        <form id="signupForm">
+            <!-- Name Input -->
+            <div class="mb-5">
+                <label for="name" class="block mb-2 text-sm font-medium text-gray-300">Full Name</label>
+                <input type="text" id="name" name="name" class="bg-gray-700/80 border border-gray-600 text-white text-sm rounded-lg focus:ring-indigo-500 focus:border-indigo-500 block w-full p-3 transition duration-300" placeholder="John Doe" required>
+            </div>
+
+            <!-- Email Input -->
+            <div class="mb-5">
+                <label for="email" class="block mb-2 text-sm font-medium text-gray-300">Email Address</label>
+                <input type="email" id="email" name="email" class="bg-gray-700/80 border border-gray-600 text-white text-sm rounded-lg focus:ring-indigo-500 focus:border-indigo-500 block w-full p-3 transition duration-300" placeholder="you@company.com" required>
+            </div>
+            
+            <!-- Phone Number Input -->
+            <div class="mb-5">
+                <label for="phone" class="block mb-2 text-sm font-medium text-gray-300">Phone Number</label>
+                <input type="tel" id="phone" name="phone" class="bg-gray-700/80 border border-gray-600 text-white text-sm rounded-lg focus:ring-indigo-500 focus:border-indigo-500 block w-full p-3 transition duration-300" placeholder="(123) 456-7890" required>
+            </div>
+
+            <!-- Department Input -->
+            <div class="mb-5">
+                <label for="department" class="block mb-2 text-sm font-medium text-gray-300">Department</label>
+                <input type="text" id="department" name="department" class="bg-gray-700/80 border border-gray-600 text-white text-sm rounded-lg focus:ring-indigo-500 focus:border-indigo-500 block w-full p-3 transition duration-300" placeholder="e.g., Marketing, Engineering" required>
+            </div>
+
+            <!-- Game Selection -->
+            <div class="mb-6">
+                 <label class="block mb-3 text-sm font-medium text-gray-300">Which game(s) will you play?</label>
+                 <p class="text-xs text-gray-400 -mt-2 mb-3">You can select both games.</p>
+                 <div class="flex flex-col sm:flex-row sm:space-x-8 space-y-3 sm:space-y-0">
+                    <div class="flex items-center">
+                        <input id="game-fifa" type="checkbox" value="FIFA" name="games" class="form-checkbox w-5 h-5 text-indigo-600 bg-gray-700 border-gray-600 rounded focus:ring-indigo-500 focus:ring-2">
+                        <label for="game-fifa" class="ml-3 text-sm font-medium text-gray-300">FIFA</label>
+                    </div>
+                    <div class="flex items-center">
+                        <input id="game-tekken" type="checkbox" value="Tekken" name="games" class="form-checkbox w-5 h-5 text-indigo-600 bg-gray-700 border-gray-600 rounded focus:ring-indigo-500 focus:ring-2">
+                        <label for="game-tekken" class="ml-3 text-sm font-medium text-gray-300">Tekken</label>
+                    </div>
+                 </div>
+                 <p id="game-error" class="text-red-500 text-xs mt-2 hidden">Please select at least one game.</p>
+            </div>
+            
+            <!-- Success Message -->
+            <div id="successMessage" class="hidden bg-green-900 border border-green-700 text-green-300 px-4 py-3 rounded-lg relative mb-6" role="alert">
+                <strong class="font-bold">Success!</strong>
+                <span class="block sm:inline">You're all signed up. Good luck!</span>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="text-white bg-indigo-600 hover:bg-indigo-700 focus:ring-4 focus:outline-none focus:ring-indigo-500 font-medium rounded-lg text-base w-full px-5 py-3 text-center transition duration-300 ease-in-out transform hover:scale-105">Sign Up Now</button>
+        </form>
+    </div>
+
+    <script>
+        const form = document.getElementById('signupForm');
+        const successMessage = document.getElementById('successMessage');
+        const gameError = document.getElementById('game-error');
+        const submitButton = form.querySelector('button[type="submit"]');
+
+        // !!! IMPORTANT !!!
+        // PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL HERE
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbwMU3fh6eY_I-USa4v1vb9hn1aFDyH3QFTttq6thUMjSKlnQYyNo8G-CPEBe0Mn96oU/exec'; 
+
+        form.addEventListener('submit', function(event) {
+            event.preventDefault(); // Prevent default form submission
+
+            // --- Validation ---
+            const fifaChecked = document.getElementById('game-fifa').checked;
+            const tekkenChecked = document.getElementById('game-tekken').checked;
+            let isValid = true;
+
+            if (!fifaChecked && !tekkenChecked) {
+                gameError.classList.remove('hidden');
+                isValid = false;
+            } else {
+                gameError.classList.add('hidden');
+            }
+            
+            // Check form validity using browser's built-in validation
+            if (!form.checkValidity() || !isValid) {
+                form.reportValidity(); // Trigger browser validation UI
+                return;
+            }
+            
+            // --- Submission Logic ---
+            const originalButtonText = submitButton.innerHTML;
+            submitButton.disabled = true;
+            submitButton.innerHTML = `
+                <svg class="animate-spin -ml-1 mr-3 h-5 w-5 text-white inline-block" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                </svg>
+                Submitting...`;
+
+            const formData = new FormData(form);
+            const data = {
+                name: formData.get('name'),
+                email: formData.get('email'),
+                phone: formData.get('phone'),
+                department: formData.get('department'),
+                games: formData.getAll('games') // Gets all checked boxes with name 'games'
+            };
+
+            fetch(scriptURL, { 
+                method: 'POST',
+                mode: 'cors',
+                cache: 'no-cache',
+                headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                body: JSON.stringify(data) 
+            })
+            .then(response => response.json())
+            .then(resData => {
+                if(resData.result === 'success'){
+                    successMessage.classList.remove('hidden');
+                    form.reset();
+                    setTimeout(() => {
+                        successMessage.classList.add('hidden');
+                    }, 5000);
+                } else {
+                    alert('An error occurred. Please try again.');
+                    console.error('Error from Google Apps Script:', resData.error);
+                }
+            })
+            .catch(error => {
+                console.error('Error submitting form!', error.message);
+                alert('A network error occurred. Please check your connection and try again.');
+            })
+            .finally(() => {
+                submitButton.disabled = false;
+                submitButton.innerHTML = originalButtonText;
+            });
+        });
+    </script>
+</body>
+</html>
+
